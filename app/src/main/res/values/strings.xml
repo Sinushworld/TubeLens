@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">TubeLens</string>
+    <string name="share_label">Analyze with TubeLens</string>
+    <string name="watcher_label">TubeLens bubble</string>
+    <string name="watcher_description">Shows a TubeLens button while you watch a video in the YouTube app. TubeLens reads the video title, channel name and view count from the YouTube screen only, on your phone. Nothing is sent anywhere until you tap the button; then only the title and channel name are used to look the video up.</string>
+</resources>

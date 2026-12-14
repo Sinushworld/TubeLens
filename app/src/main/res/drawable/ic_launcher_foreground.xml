@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Lens ring -->
+    <path
+        android:pathData="M31,50 a19,19 0 1,0 38,0 a19,19 0 1,0 -38,0"
+        android:strokeWidth="6"
+        android:strokeColor="#FFFFFF"
+        android:fillColor="#00000000" />
+    <!-- Handle -->
+    <path
+        android:pathData="M64,64 L76,76"
+        android:strokeWidth="8"
+        android:strokeLineCap="round"
+        android:strokeColor="#FFFFFF" />
+    <!-- Play triangle -->
+    <path
+        android:pathData="M45,41 L60,50 L45,59 Z"
+        android:fillColor="#FFFFFF" />
+</vector>
